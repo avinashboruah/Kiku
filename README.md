@@ -12,5 +12,6 @@ Kiku is currently in the planning stage. These documents describe its intended d
 - [Purpose](docs/purpose.md): the problem Kiku exists to solve, its proposed scope, and how to judge its usefulness.
 - [Conversational behavior discussion](docs/conversational-behavior.md): completed agenda decisions for listening, responding, interruptions, continuity, and success criteria.
 - [MVP](docs/mvp.md): desktop/Python scope, package and demo structure, validation goals, and deferred capabilities.
+- [Initial platform and runtime](docs/platform-and-runtime.md): asynchronous Python library, host integration, audio boundaries, and runtime decisions.
 
-The MVP targets a desktop/Python application. The initial operating system, provider setup, and detailed architecture remain to be selected.
+The MVP targets a desktop/Python application, with Kiku running as an asynchronous library inside the host process. The initial operating system, supported Python version, provider setup, and detailed architecture remain to be selected.
