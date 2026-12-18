@@ -108,7 +108,7 @@ Numeric targets and repeatable acceptance tests must be defined before release r
 - Initial language support and representative test conversations.
 - Public API shape and package configuration.
 - Latency targets, expected operating cost, and failure-handling expectations.
-- Audio and transcript processing, logging, consent, and retention defaults.
+- Audio and transcript processing, logging, consent, and retention defaults defined in [KIKU-006](privacy-consent-retention.md).
 
 ## Delivery Sequence
 
