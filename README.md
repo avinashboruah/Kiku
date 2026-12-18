@@ -15,5 +15,6 @@ Kiku is currently in the planning stage. These documents describe its intended d
 - [Initial platform and runtime](docs/platform-and-runtime.md): asynchronous Python library, host integration, audio boundaries, and runtime decisions.
 - [Architecture](docs/architecture.md): native speech-to-speech conversation path, application agent integration, and remaining architecture decisions.
 - [Privacy, consent, and audio retention](docs/privacy-consent-retention.md): agreed voice-data defaults, ownership, cleanup, and remaining provider checks.
+- [Prototype evaluation scenarios](docs/prototype-evaluation.md): English-first human conversation tests, technical measurements, participant feedback, and acceptance planning.
 
 The MVP targets a desktop/Python application, with Kiku running as an asynchronous library inside the host process. The initial operating system, supported Python version, provider setup, and detailed architecture remain to be selected.
