@@ -369,6 +369,8 @@ The detailed Python API should cover audio input/output, session controls, appli
 
 ## Remaining Decisions
 
+Evaluate the architecture using [KIKU-007 — Prototype Evaluation Scenarios](prototype-evaluation.md), including natural English speech, playback interruption, host task routing, connection recovery, and reuse.
+
 Agreed privacy defaults, including remembered permission with explicit Start, no default log files, and explicit Resume after connection loss, are defined in [KIKU-006 — Privacy, Consent, and Audio Retention](privacy-consent-retention.md). They refine the ownership boundaries above without adding application storage responsibilities to Kiku.
 
 - Select the initial provider after evaluating the conversation path.
