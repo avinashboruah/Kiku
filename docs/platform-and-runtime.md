@@ -78,7 +78,7 @@ Running inside the host process keeps the initial integration and deployment mod
 - Provider setup and the choice between separate speech/text/speech stages and speech-to-speech processing.
 - Public API signatures, event contracts, and event-loop integration.
 - Package distribution and dependency strategy.
-- Credentials, audio and transcript handling, logging, consent, and retention defaults.
+- Credentials, audio and transcript handling, logging, consent, and retention defaults; see the agreed defaults in [KIKU-006](privacy-consent-retention.md).
 
 These decisions refine the selected platform direction. They must be resolved as needed before implementation and release validation; this document does not claim compatibility with untested environments.
 
