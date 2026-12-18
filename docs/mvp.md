@@ -80,6 +80,8 @@ Keep extension points where useful, while implementing the first complete path b
 
 ## Validation and Completion Criteria
 
+Scenario coverage and the human evaluation approach are defined in [KIKU-007 — Prototype Evaluation Scenarios](prototype-evaluation.md). Numeric release targets remain pending baseline evaluation.
+
 The MVP milestone is:
 
 > A developer can integrate Kiku from its documentation, hold a natural voice conversation, interrupt and correct it, and continue without broken playback or lost conversational context.
