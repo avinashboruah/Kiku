@@ -236,7 +236,7 @@ The intended behavior is:
 
 A voice connection failure does not prove that host application work stopped. Keep task outcomes separate, and do not automatically repeat tool actions merely because the voice session reconnects. Task reconciliation and retry contracts require further design.
 
-Exact failure thresholds, capture behavior during a pause, reconnect attempts, and automatic versus user-triggered resumption remain open. The decision to pause and report severe degradation is agreed.
+Capture pauses during connection loss and requires explicit user Resume after recovery, as defined in KIKU-006. Exact failure thresholds, reconnect attempts, and implementation contracts remain open. The decision to pause and report severe degradation is agreed.
 
 ### Validation Goals
 
@@ -369,10 +369,12 @@ The detailed Python API should cover audio input/output, session controls, appli
 
 ## Remaining Decisions
 
+Agreed privacy defaults, including remembered permission with explicit Start, no default log files, and explicit Resume after connection loss, are defined in [KIKU-006 — Privacy, Consent, and Audio Retention](privacy-consent-retention.md). They refine the ownership boundaries above without adding application storage responsibilities to Kiku.
+
 - Select the initial provider after evaluating the conversation path.
 - Specify the detailed state, event, scheduling, and cancellation contracts for the agreed session coordinator.
 - Select audio formats, chunk sizes, queue limits, playback-progress contracts, and an echo-handling method.
-- Define idle timeouts, degradation thresholds, paused capture behavior, and reconnection/resumption rules.
+- Define idle timeouts, degradation thresholds, and reconnection contracts implementing the explicit-resume rule in KIKU-006.
 - Specify the record format and provider mechanisms for the agreed correction, interruption, and delivery rules.
 - Specify the public Python API and host tool integration interfaces.
 
