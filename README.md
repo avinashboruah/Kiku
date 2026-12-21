@@ -17,4 +17,8 @@ Kiku is currently in the planning stage. These documents describe its intended d
 - [Privacy, consent, and audio retention](docs/privacy-consent-retention.md): agreed voice-data defaults, ownership, cleanup, and remaining provider checks.
 - [Prototype evaluation scenarios](docs/prototype-evaluation.md): English-first human conversation tests, technical measurements, participant feedback, and acceptance planning.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance. [AGENTS.md](AGENTS.md) gives coding agents project rules. [.gitignore](.gitignore) excludes local Python output and secrets from Git.
+
 The MVP targets a Linux desktop/Python application, with Kiku running as an asynchronous library inside the host process. It uses native real-time speech-to-speech; Kiku is reusable across host applications, with Poiesis as one possible example. The supported Python version, provider, and detailed API contracts remain to be selected.
