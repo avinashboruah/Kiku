@@ -10,7 +10,7 @@
 
 Kiku initially runs as an **asynchronous Python library inside the host application's process**. A host imports the package, configures its providers and audio integration, creates a voice session, and starts or stops that session through the public API.
 
-The first demonstration environment is a desktop/Python application. This establishes where the engine runs and how applications integrate it, while preserving the reusable scope defined in [KIKU-003 — MVP](mvp.md).
+The first demonstration environment is a Linux desktop/Python application. Kiku remains reusable across host applications, with Poiesis as one possible example.
 
 ## Platform and Runtime Boundaries
 
@@ -18,7 +18,7 @@ The first demonstration environment is a desktop/Python application. This establ
 |---|---|
 | Language and runtime | Python; supported version to be selected |
 | Execution model | Asynchronous library running in the host application's process |
-| First environment | Desktop/Python application; initial operating system to be selected |
+| First environment | Linux desktop/Python application |
 | Integration | Import the package, configure providers and audio adapters, create and control a session |
 | Desktop audio | Microphone input and speaker output through device adapters |
 | Provider setup | One initial setup behind replaceable provider adapters |
@@ -61,7 +61,7 @@ Audio formats, buffering, playback progress reporting, and cancellation support 
 
 Build a small desktop demo with microphone input, speaker output, start/stop controls, and visible session status. It must use the same public API exposed to other applications, making it a practical integration reference.
 
-Select one operating system for initial validation. Headphones may simplify early development, but speaker use must also be evaluated because microphone pickup of generated audio can cause false interruptions. Record supported audio conditions and limitations.
+Use Linux for initial validation. Headphones may simplify early development, but speaker use must also be evaluated because microphone pickup of generated audio can cause false interruptions. Record supported audio conditions and limitations.
 
 ## Reuse and Future Integration
 
@@ -73,9 +73,9 @@ Running inside the host process keeps the initial integration and deployment mod
 
 ## Open Decisions
 
-- Initial desktop operating system and supported Python version.
+- Supported Python version.
 - Audio device library, formats, buffering, and supported hardware conditions.
-- Provider setup and the choice between separate speech/text/speech stages and speech-to-speech processing.
+- Initial native speech-to-speech provider setup.
 - Public API signatures, event contracts, and event-loop integration.
 - Package distribution and dependency strategy.
 - Credentials, audio and transcript handling, logging, consent, and retention defaults; see the agreed defaults in [KIKU-006](privacy-consent-retention.md).
