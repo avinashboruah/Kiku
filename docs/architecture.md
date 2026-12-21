@@ -380,4 +380,4 @@ Agreed privacy defaults, including remembered permission with explicit Start, no
 - Specify the record format and provider mechanisms for the agreed correction, interruption, and delivery rules.
 - Specify the public Python API and host tool integration interfaces.
 
-The initial OS and supported Python version remain open as recorded in KIKU-004.
+Linux is the first OS. The supported Python version remains open, as recorded in KIKU-004.
