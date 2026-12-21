@@ -43,7 +43,7 @@ The demo must use the same public API available to other applications. It should
 
 ### One Working Provider Setup
 
-Integrate one complete provider setup for the voice conversation flow. This may involve separate services or a speech-to-speech service; provider selection and architecture remain open.
+Integrate one complete native real-time speech-to-speech provider setup for the voice conversation flow. Provider selection remains open; the conversation path is the MVP choice.
 
 Evaluate the chosen setup against progressive delivery, interruption handling, context management, and voice quality. Record any limitations against the intended experience explicitly.
 
@@ -61,7 +61,7 @@ Kiku coordinates the interaction; the connected AI and voice provider also influ
 
 ## Platform and Audio Boundaries
 
-Start with one desktop operating system. The initial OS has not yet been selected; cross-platform support follows validation of the first environment.
+Start on Linux for the desktop MVP. Cross-platform support follows validation of the first environment.
 
 Headphones may simplify early development. Speaker playback must also be an explicit validation scenario because microphone pickup of the AI's own voice can be mistaken for a user interruption.
 
@@ -105,8 +105,8 @@ Numeric targets and repeatable acceptance tests must be defined before release r
 
 ## Decisions Needed Before Implementation
 
-- Initial operating system and supported audio setup.
-- First provider setup and pipeline architecture.
+- Supported Linux audio setup and Python version.
+- Initial provider setup for the agreed native speech-to-speech path.
 - Initial language support and representative test conversations.
 - Public API shape and package configuration.
 - Latency targets, expected operating cost, and failure-handling expectations.
