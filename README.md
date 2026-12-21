@@ -22,3 +22,7 @@ Kiku is currently in the planning stage. These documents describe its intended d
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance. [AGENTS.md](AGENTS.md) gives coding agents project rules. [.gitignore](.gitignore) excludes local Python output and secrets from Git.
 
 The MVP targets a Linux desktop/Python application, with Kiku running as an asynchronous library inside the host process. It uses native real-time speech-to-speech; Kiku is reusable across host applications, with Poiesis as one possible example. The supported Python version, provider, and detailed API contracts remain to be selected.
+
+## License
+
+Kiku is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
