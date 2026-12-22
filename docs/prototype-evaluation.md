@@ -121,7 +121,8 @@ Evaluation results are deliberate test artifacts, distinct from default applicat
 
 - Linux audio devices and supported test conditions for the selected GPT-Live and LiveKit setup.
 - Participant coverage and number of repetitions per scenario.
-- Numeric latency, interruption, and reliability targets following baseline measurement.
+- Measure voice response-start time from the end of user speech to first audible assistant speech. Treat 300–400 ms as an aspiration only; set pass/fail targets after baseline measurement.
+- Numeric interruption and reliability targets following baseline measurement.
 - Feedback rating method, if a scale is used.
 - Retention and access policy for evaluation artifacts; separate recording approval if recordings are needed.
 
