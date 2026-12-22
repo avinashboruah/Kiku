@@ -31,7 +31,7 @@ The asynchronous design should allow ongoing audio, provider communication, and 
 
 The Python engine runs locally with the desktop host. This does not imply that speech recognition, AI inference, or speech generation must run on the same machine.
 
-The selected provider setup may send audio or text to external services. Local versus cloud processing, provider selection, credentials, and data-handling policies remain open decisions. Offline operation is not established by this runtime choice.
+The first hosted provider is GPT-Live. Audio and related session data may go to external services; review the selected provider's current data terms and settings before use. Haru is a local feasibility experiment, not an offline MVP promise. Credentials and the exact LiveKit connection setup remain implementation decisions.
 
 ## Integration Flow
 
@@ -75,7 +75,7 @@ Running inside the host process keeps the initial integration and deployment mod
 
 - Supported Python version.
 - Audio device library, formats, buffering, and supported hardware conditions.
-- Initial native speech-to-speech provider setup.
+- GPT-Live connection setup through the planned LiveKit media layer.
 - Public API signatures, event contracts, and event-loop integration.
 - Package distribution and dependency strategy.
 - Credentials, audio and transcript handling, logging, consent, and retention defaults; see the agreed defaults in [KIKU-006](privacy-consent-retention.md).
