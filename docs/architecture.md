@@ -2,14 +2,20 @@
 
 **Project:** Kiku  
 **Status:** Initial architecture direction agreed — detailed contracts and implementation pending  
-**Version:** 0.5.0  
-**Updated:** 2026-12-17
+**Version:** 0.6.0
+**Updated:** 2026-12-22
 
 ## Purpose
 
 Define how Kiku delivers natural voice conversation and connects it to application work. Build on the [MVP](mvp.md), [platform and runtime](platform-and-runtime.md), and [conversational behavior](conversational-behavior.md).
 
 Kiku remains an asynchronous Python library inside the host application's process. This document defines intended architecture, not implemented capabilities.
+
+### Real-Time Platform Direction
+
+Use LiveKit as the real-time media platform for the longer-term audio, video, web, mobile, and call path. Kiku remains the smaller voice-session layer and does not own the host application's agent or task logic. Do not use the LiveKit Agents framework in the initial design; Kiku should use lower-level LiveKit media tools. GPT-Live is the first hosted speech-to-speech provider, as recorded in [KIKU-010](provider-evaluation.md).
+
+The direct connection between the lower-level LiveKit media tools and GPT-Live has not been proven yet. Validate audio routing, interruption behavior, context handling, and session cleanup in the prototype before treating this direction as implemented.
 
 ## Architecture Agenda
 
@@ -373,7 +379,7 @@ Evaluate the architecture using [KIKU-007 — Prototype Evaluation Scenarios](pr
 
 Agreed privacy defaults, including remembered permission with explicit Start, no default log files, and explicit Resume after connection loss, are defined in [KIKU-006 — Privacy, Consent, and Audio Retention](privacy-consent-retention.md). They refine the ownership boundaries above without adding application storage responsibilities to Kiku.
 
-- Select the initial provider after evaluating the conversation path.
+- Validate the LiveKit media path with GPT-Live, including interruption and context behavior.
 - Specify the detailed state, event, scheduling, and cancellation contracts for the agreed session coordinator.
 - Select audio formats, chunk sizes, queue limits, playback-progress contracts, and an echo-handling method.
 - Define idle timeouts, degradation thresholds, and reconnection contracts implementing the explicit-resume rule in KIKU-006.
