@@ -6,7 +6,8 @@ Read the relevant project documents in the README before changing product behavi
 
 - Kiku is a reusable voice engine; Poiesis is one possible host application.
 - The MVP targets a Linux desktop/Python application.
-- Native real-time speech-to-speech is the MVP conversation path. Provider choice is still open.
+- Native real-time speech-to-speech is the MVP conversation path. GPT-Live is the first hosted provider; Haru is a local feasibility experiment.
+- LiveKit is the planned real-time media platform. Kiku does not use the LiveKit Agents framework in the initial design; host applications own their agents and application work. Integration remains to be validated.
 - Kiku owns voice-session behavior. The host owns application agents, permissions, task execution, and application storage.
 - User interruption stops speech; it does not automatically cancel host work.
 - After connection loss, capture stays paused until the user explicitly resumes.
