@@ -44,7 +44,7 @@ The first milestone should show that a developer can configure the supported ser
 - Which general conversation scenario defines the first end-to-end milestone?
 - Which Linux audio setup and Python version will the first pipeline support?
 - What language and packaging format will the initial plugin use?
-- Which providers and audio formats will be supported first?
+- Which audio formats will the first GPT-Live setup support, and when is another provider needed?
 - What streaming, turn-taking, and interruption behaviors must the first release demonstrate?
 - What latency, cost, and data-handling requirements must the first release meet?
 
