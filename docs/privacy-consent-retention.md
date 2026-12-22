@@ -63,7 +63,7 @@ Depending on integration needs, the voice provider may receive audio, instructio
 
 The host should supply only the application information needed for the current interaction. It is responsible for filtering sensitive fields from tool results before handing them to the voice session. Kiku routes supported data; it must not claim to understand and sanitize every application's business data.
 
-Before provider selection is finalized, record processing destinations, retention settings, use of data for training where applicable, available deletion controls, and any limits on those controls. These are verification items, not assumptions about any provider.
+For the selected provider, record processing destinations, retention settings, use of data for training where applicable, available deletion controls, and any limits on those controls before making user-facing claims. These are verification items, not assumptions about any provider.
 
 ## Diagnostics and Credentials
 
