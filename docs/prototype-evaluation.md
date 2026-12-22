@@ -119,7 +119,7 @@ Evaluation results are deliberate test artifacts, distinct from default applicat
 
 ## Remaining Decisions
 
-- Initial provider, Linux audio devices, and supported test conditions.
+- Linux audio devices and supported test conditions for the selected GPT-Live and LiveKit setup.
 - Participant coverage and number of repetitions per scenario.
 - Numeric latency, interruption, and reliability targets following baseline measurement.
 - Feedback rating method, if a scale is used.
