@@ -43,7 +43,7 @@ The demo must use the same public API available to other applications. It should
 
 ### One Working Provider Setup
 
-Integrate one complete native real-time speech-to-speech provider setup for the voice conversation flow. Provider selection remains open; the conversation path is the MVP choice.
+Integrate one complete native real-time speech-to-speech provider setup for the voice conversation flow. GPT-Live is selected as the first hosted provider; Haru is only a local feasibility experiment. LiveKit integration and provider behavior still need prototype validation.
 
 Evaluate the chosen setup against progressive delivery, interruption handling, context management, and voice quality. Record any limitations against the intended experience explicitly.
 
@@ -106,7 +106,7 @@ Numeric targets and repeatable acceptance tests must be defined before release r
 ## Decisions Needed Before Implementation
 
 - Supported Linux audio setup and Python version.
-- Initial provider setup for the agreed native speech-to-speech path.
+- GPT-Live integration details for the agreed native speech-to-speech path.
 - Initial language support and representative test conversations.
 - Public API shape and package configuration.
 - Latency targets, expected operating cost, and failure-handling expectations.
